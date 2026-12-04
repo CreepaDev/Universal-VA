@@ -1,7 +1,7 @@
 {
-  "version": "0.7.13",
+  "version": "0.7.14",
   "file": "update/universeslaunch.exe",
-  "sha256": "fde3cbd12f8e7ebe7cfa5afeeb41a95b7330497e0087b3486919a9e1f1975b57",
-  "notes": "fixed bugs, added remove voice packed, charged nickname, + css new year vibe :)",
-  "sig": "e8e3f3eddb4a6a9e0092e5b6a8692de1ec47be5b832a1859e76354263b0818174ec31cd792e83885cab5c1d9433348b2e9a1647f62546a1a795df2ceb37c750e"
+  "sha256": "d1b9dc014e8b3c74db3b7bcb476d2a4ef43d7b62d018b735b7279cb8cf465d73",
+  "notes": "Редизайн Гирлянда фикс Паралакса",
+  "sig": "9c68edb0f9ba5e9594a4598fbd96ce19f916c45a3b6148c1aa48a0aea2d0adc8e503228552005e7b716688db2f58ab95c709c74c357f94eee69c45fc0b07820c"
 }
