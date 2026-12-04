@@ -1,7 +1,7 @@
 {
-  "version": "0.7.14",
+  "version": "0.7.15",
   "file": "update/universeslaunch.exe",
-  "sha256": "d1b9dc014e8b3c74db3b7bcb476d2a4ef43d7b62d018b735b7279cb8cf465d73",
-  "notes": "Редизайн Гирлянда фикс Паралакса",
-  "sig": "9c68edb0f9ba5e9594a4598fbd96ce19f916c45a3b6148c1aa48a0aea2d0adc8e503228552005e7b716688db2f58ab95c709c74c357f94eee69c45fc0b07820c"
+  "sha256": "e5d1bdc3376ac179ddac4f3135e5d7975c579632cebfdb160e63177a0d6e7571",
+  "notes": "Фиксы редизайн.",
+  "sig": "c3b0962ff390b6ef24cc36ac7866d401e00533c0c452a8d14c57a5a95c18fb31c2867d698d43d51fff48ea6cd082b4f0b938f6907fc3e9965b3b97b42256360f"
 }
