@@ -1,7 +1,7 @@
 {
   "version": "0.7.16",
   "file": "update/universeslaunch.exe",
-  "sha256": "28c719f83c0b7af8e0e51884148b0f6f11445431a28b2fc6c2f3206ddeb874da",
-  "notes": "fix",
-  "sig": "f4cfc60d4e451de3df996f36d9112485801fd1e3b9d99d0ce8490755544040a85a04f06ab5ed6ea37ca56c82faf4c4dd7b40a3559a4a9afd5f800d1f791e4b0e"
+  "sha256": "b382e6e6e6d659c1462a86fb2ed5936362adee20f573e75a44b917fa719b6876",
+  "notes": "Обновление 0.7.16",
+  "sig": "9dfe8e9f1fcc93f1429addc5038e8a37ff481db58c96fd0a9a2eacd1d69c6fc51e55843c00a8583bca68be52262d380e6aafe8c4718aa3794892b0d7fca8710b"
 }
