@@ -1,7 +1,7 @@
 {
-  "version": "0.7.15",
+  "version": "0.7.16",
   "file": "update/universeslaunch.exe",
-  "sha256": "e5d1bdc3376ac179ddac4f3135e5d7975c579632cebfdb160e63177a0d6e7571",
-  "notes": "Фиксы редизайн.",
-  "sig": "c3b0962ff390b6ef24cc36ac7866d401e00533c0c452a8d14c57a5a95c18fb31c2867d698d43d51fff48ea6cd082b4f0b938f6907fc3e9965b3b97b42256360f"
+  "sha256": "28c719f83c0b7af8e0e51884148b0f6f11445431a28b2fc6c2f3206ddeb874da",
+  "notes": "fix",
+  "sig": "f4cfc60d4e451de3df996f36d9112485801fd1e3b9d99d0ce8490755544040a85a04f06ab5ed6ea37ca56c82faf4c4dd7b40a3559a4a9afd5f800d1f791e4b0e"
 }
