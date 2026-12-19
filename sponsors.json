@@ -6,6 +6,13 @@
       "boosty": "",
       "name": "Пашив",
       "description": "Наш самый преданный спонсор и друг!"
+    },
+    {
+      "avatar": "https://raw.githubusercontent.com/CreepaDev/Universal-VA/main/Sponsor/Sheva.png",
+      "link": "",
+      "boosty": "",
+      "name": "Sheva",
+      "description": "Крутой типочок!"
     }
   ] 
 }
